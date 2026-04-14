@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Aniversário Alice 🎉</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            text-align: center;
+            font-family: Arial, sans-serif;
+            color: white;
+            padding-top: 100px;
+        }
+        h1 {
+            font-size: 50px;
+            animation: pulse 1s infinite;
+        }
+        p {
+            font-size: 26px;
+        }
+        .idade {
+            font-size: 40px;
+            margin-top: 20px;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <h1>🎂 Feliz Aniversário, Alice! 🎉</h1>
+    <p>Hoje é um dia muito especial 💖</p>
+    <div class="idade">✨ 21 anos ✨</div>
+    <p>Que sua vida seja cheia de alegria, amor e sucesso! 🥳</p>
+    <p>Aproveite cada momento! 🎈</p>
+</body>
+</html>
